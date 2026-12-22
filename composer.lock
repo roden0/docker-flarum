@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "aa5a06cb999751d46269cf0461d2b7e8",
+    "content-hash": "11e35a6ed31bd9b49c3fbce361fc8a07",
     "packages": [
         {
             "name": "asispts/http-accept",
@@ -3411,6 +3411,99 @@
                 }
             ],
             "time": "2026-10-17T10:11:26+00:00"
+        },
+        {
+            "name": "flectar/flarum-turnstile",
+            "version": "2.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/flectar/flarum-ext-turnstile.git",
+                "reference": "e9e0a2ae5624f03523bf882d351216285d921ef5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/flectar/flarum-ext-turnstile/zipball/e9e0a2ae5624f03523bf882d351216285d921ef5",
+                "reference": "e9e0a2ae5624f03523bf882d351216285d921ef5",
+                "shasum": ""
+            },
+            "require": {
+                "flarum/core": "^2.0",
+                "guzzlehttp/guzzle": "^7.0",
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "flarum/phpstan": "^2.0",
+                "flarum/testing": "^2.0"
+            },
+            "type": "flarum-extension",
+            "extra": {
+                "flarum-cli": {
+                    "modules": {
+                        "js": true,
+                        "css": true,
+                        "admin": true,
+                        "forum": true,
+                        "locale": true,
+                        "gitConf": true,
+                        "styleci": true,
+                        "jsCommon": true,
+                        "prettier": true,
+                        "typescript": true,
+                        "bundlewatch": false,
+                        "editorConfig": true,
+                        "githubActions": true,
+                        "backendTesting": true
+                    }
+                },
+                "flarum-extension": {
+                    "icon": {
+                        "image": "resources/assets/Cloudflare_Turnstile_logo.svg",
+                        "backgroundSize": "80%",
+                        "backgroundColor": "#ffffff",
+                        "backgroundRepeat": "no-repeat",
+                        "backgroundPosition": "center"
+                    },
+                    "title": "Cloudflare Turnstile",
+                    "category": "feature"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Flectar\\Turnstile\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Flectar",
+                    "email": "tomas@flectar.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Adds Cloudflare Turnstile CAPTCHA protection to your Flarum forum.",
+            "homepage": "https://flectar.com/",
+            "keywords": [
+                "captcha",
+                "cloudflare",
+                "flarum",
+                "turnstile"
+            ],
+            "support": {
+                "forum": "https://discuss.flarum.org/",
+                "issues": "https://github.com/flectar/flarum-ext-turnstile/issues/",
+                "source": "https://github.com/flectar/flarum-ext-turnstile/"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/flectar",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-11-02T18:25:44+00:00",
+            "published-time": "2026-11-02T18:26:46+00:00"
         },
         {
             "name": "fof/formatting",
@@ -12796,5 +12889,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

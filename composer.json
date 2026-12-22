@@ -42,6 +42,7 @@
         "flarum/subscriptions": "*",
         "flarum/suspend": "*",
         "flarum/tags": "*",
+        "flectar/flarum-turnstile": "^2.0",
         "fof/formatting": "^2.0",
         "fof/links": "^2.0",
         "fof/merge-discussions": "^2.0",

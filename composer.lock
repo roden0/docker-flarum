@@ -1602,21 +1602,21 @@
         },
         {
             "name": "flarum/audit",
-            "version": "v2.0.2",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/audit.git",
-                "reference": "44c89218b9302f947de7af7314be317a2f76ef01"
+                "reference": "4a746e64062803196c51787f8417baa736c4ed4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/audit/zipball/44c89218b9302f947de7af7314be317a2f76ef01",
-                "reference": "44c89218b9302f947de7af7314be317a2f76ef01",
+                "url": "https://api.github.com/repos/flarum/audit/zipball/4a746e64062803196c51787f8417baa736c4ed4b",
+                "reference": "4a746e64062803196c51787f8417baa736c4ed4b",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "flarum/core": "^2.0.0"
+                "flarum/core": "^2.1.0"
             },
             "require-dev": {
                 "flarum/approval": "*",
@@ -1626,7 +1626,7 @@
                 "flarum/sticky": "*",
                 "flarum/suspend": "*",
                 "flarum/tags": "*",
-                "flarum/testing": "^2.0.0"
+                "flarum/testing": "^2.1.0"
             },
             "type": "flarum-extension",
             "extra": {
@@ -1686,7 +1686,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-17T21:59:29+00:00"
+            "time": "2026-12-18T08:27:21+00:00"
         },
         {
             "name": "flarum/bbcode",

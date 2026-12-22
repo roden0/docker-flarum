@@ -4191,29 +4191,29 @@
         },
         {
             "name": "fof/user-directory",
-            "version": "2.0.2",
+            "version": "2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/FriendsOfFlarum/user-directory.git",
-                "reference": "14eda452d43ce27b719ec9ecf0f13a3437f82635"
+                "reference": "7fada823fc024442c14469785faf1b3675091244"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FriendsOfFlarum/user-directory/zipball/14eda452d43ce27b719ec9ecf0f13a3437f82635",
-                "reference": "14eda452d43ce27b719ec9ecf0f13a3437f82635",
+                "url": "https://api.github.com/repos/FriendsOfFlarum/user-directory/zipball/7fada823fc024442c14469785faf1b3675091244",
+                "reference": "7fada823fc024442c14469785faf1b3675091244",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "flarum/core": "^2.0.0"
+                "flarum/core": "^2.1.0-beta.1"
             },
             "replace": {
                 "flagrow/user-directory": "*"
             },
             "require-dev": {
-                "flarum/phpstan": "2.x-dev",
-                "flarum/suspend": "^2.0.0",
-                "flarum/testing": "^2.0.0"
+                "flarum/phpstan": "^2.1.0-beta.1",
+                "flarum/suspend": "^2.1.0-beta.1",
+                "flarum/testing": "^2.1.0-beta.1"
             },
             "type": "flarum-extension",
             "extra": {
@@ -4227,7 +4227,7 @@
                     }
                 },
                 "branch-alias": {
-                    "2.x": "2.x-dev"
+                    "dev-2.x": "2.x-dev"
                 },
                 "flarum-extension": {
                     "icon": {
@@ -4277,7 +4277,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-23T10:36:31+00:00"
+            "time": "2026-12-03T09:10:54+00:00"
         },
         {
             "name": "foro/tema",

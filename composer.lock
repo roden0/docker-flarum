@@ -3157,25 +3157,25 @@
         },
         {
             "name": "flarum/subscriptions",
-            "version": "v2.0.1",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/subscriptions.git",
-                "reference": "0071820cc6cdcffcf523c11899e101b64c4fb18e"
+                "reference": "08eb3d12fcabcfac8e51dfae0870a920869db4b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/subscriptions/zipball/0071820cc6cdcffcf523c11899e101b64c4fb18e",
-                "reference": "0071820cc6cdcffcf523c11899e101b64c4fb18e",
+                "url": "https://api.github.com/repos/flarum/subscriptions/zipball/08eb3d12fcabcfac8e51dfae0870a920869db4b5",
+                "reference": "08eb3d12fcabcfac8e51dfae0870a920869db4b5",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.0.0"
+                "flarum/core": "^2.1.0"
             },
             "require-dev": {
                 "flarum/approval": "@dev",
                 "flarum/markdown": "@dev",
-                "flarum/testing": "^2.0.0"
+                "flarum/testing": "^2.1.0"
             },
             "type": "flarum-extension",
             "extra": {
@@ -3238,7 +3238,7 @@
                     "type": "website"
                 }
             ],
-            "time": "2026-10-12T11:07:05+00:00"
+            "time": "2026-12-18T08:27:21+00:00"
         },
         {
             "name": "flarum/suspend",

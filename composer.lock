@@ -1928,23 +1928,23 @@
         },
         {
             "name": "flarum/deck",
-            "version": "v2.0.2",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flarum/deck.git",
-                "reference": "aa8f13654d5e6b00d060da5b2d2667fa7ecba2a3"
+                "reference": "be309155df601ae5aabcb5321510491c32614dd8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/flarum/deck/zipball/aa8f13654d5e6b00d060da5b2d2667fa7ecba2a3",
-                "reference": "aa8f13654d5e6b00d060da5b2d2667fa7ecba2a3",
+                "url": "https://api.github.com/repos/flarum/deck/zipball/be309155df601ae5aabcb5321510491c32614dd8",
+                "reference": "be309155df601ae5aabcb5321510491c32614dd8",
                 "shasum": ""
             },
             "require": {
-                "flarum/core": "^2.0.0"
+                "flarum/core": "^2.1.0"
             },
             "require-dev": {
-                "flarum/testing": "^2.0.0"
+                "flarum/testing": "^2.1.0"
             },
             "type": "flarum-extension",
             "extra": {
@@ -2017,7 +2017,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-10-16T14:34:51+00:00"
+            "time": "2026-12-18T08:27:21+00:00"
         },
         {
             "name": "flarum/emoji",
